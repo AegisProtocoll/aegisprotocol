@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis Protocol | Ops</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --text-color: #e0e0e0;
+            --accent-color: #00ff41; /* Cyber Green */
+            --dim-color: #555;
+            --font-stack: 'Courier New', Courier, monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-stack);
+            line-height: 1.6;
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Terminal Header Style */
+        header {
+            border-bottom: 1px solid var(--dim-color);
+            padding-bottom: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .status {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+        }
+
+        .blink {
+            animation: blinker 1s linear infinite;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+
+        /* Services Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            border: 1px solid var(--dim-color);
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 10px rgba(0, 255, 65, 0.1);
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+
+        p {
+            font-size: 0.9rem;
+            color: #bbb;
+        }
+
+        /* Footer / Contact */
+        footer {
+            border-top: 1px solid var(--dim-color);
+            padding-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        a {
+            color: var(--text-color);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--accent-color);
+        }
+
+        a:hover {
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p class="status">root@aegis:~$ ./init_sequence.sh<span class="blink">_</span></p>
+        <br>
+        <h1>Aegis Protocol</h1>
+        <p>Zero-Cost. High-OpSec. Digital Systems Architecture.</p>
+    </header>
+
+    <main>
+        <div class="grid">
+            <div class="card">
+                <h2>01 // CYBER</h2>
+                <p>Security-first deployment. Hardened Linux environments. OpSec auditing and anonymity protocols.</p>
+            </div>
+
+            <div class="card">
+                <h2>02 // CODE</h2>
+                <p>Minimalist web development. Raw HTML/CSS/JS. High performance. No bloatware. Vercel deployment.</p>
+            </div>
+
+            <div class="card">
+                <h2>03 // CREATIVE</h2>
+                <p>Abstract identity design. UI/UX focus. Distraction-free branding for technical agencies.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>STATUS: <span style="color: var(--accent-color)">OPERATIONAL</span></p>
+        <br>
+        <p>CONTACT: <a href="mailto:aegisprotocol.ops@gmail.com">aegisprotocol.ops@gmail.com</a></p>
+        <p>GITHUB: <a href="https://github.com/AegisProtocoll" target="_blank">github.com/AegisProtocoll</a></p>
+    </footer>
+
+</body>
+</html>
